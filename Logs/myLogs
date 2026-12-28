@@ -1,0 +1,40 @@
+2026-12-28T11:10:54.277+05:30  INFO 988 --- [ems] [restartedMain] com.jsp.ems.EmsApplication               : Starting EmsApplication using Java 21.0.12.1 with PID 988 (E:\IntellijProjects\ems\target\classes started by kunch in E:\IntellijProjects\ems)
+2026-12-28T11:10:54.304+05:30  INFO 988 --- [ems] [restartedMain] com.jsp.ems.EmsApplication               : No active profile set, falling back to 1 default profile: "default"
+2026-12-28T11:10:54.814+05:30  INFO 988 --- [ems] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-28T11:10:54.821+05:30  INFO 988 --- [ems] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-28T11:10:58.226+05:30  INFO 988 --- [ems] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-28T11:10:58.424+05:30  INFO 988 --- [ems] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 166 ms. Found 1 JPA repository interface.
+2026-12-28T11:11:00.858+05:30  INFO 988 --- [ems] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-12-28T11:11:00.906+05:30  INFO 988 --- [ems] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-28T11:11:00.908+05:30  INFO 988 --- [ems] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.30]
+2026-12-28T11:11:01.055+05:30  INFO 988 --- [ems] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6099 ms
+2026-12-28T11:11:01.702+05:30  INFO 988 --- [ems] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-28T11:11:01.901+05:30  INFO 988 --- [ems] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.18.Final
+2026-12-28T11:11:04.591+05:30  INFO 988 --- [ems] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-28T11:11:04.818+05:30  INFO 988 --- [ems] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-28T11:11:06.090+05:30  INFO 988 --- [ems] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@44bb2a7b
+2026-12-28T11:11:06.124+05:30  INFO 988 --- [ems] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-28T11:11:06.547+05:30  WARN 988 --- [ems] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-12-28T11:11:06.720+05:30  INFO 988 --- [ems] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/empdb]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 18.6
+	Default catalog/schema: empdb/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-28T11:11:10.859+05:30  INFO 988 --- [ems] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-28T11:11:11.097+05:30  INFO 988 --- [ems] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-28T11:11:12.015+05:30  INFO 988 --- [ems] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-28T11:11:13.049+05:30  WARN 988 --- [ems] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-28T11:11:14.452+05:30  INFO 988 --- [ems] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-12-28T11:11:14.463+05:30  INFO 988 --- [ems] [restartedMain] com.jsp.ems.EmsApplication               : Started EmsApplication in 22.37 seconds (process running for 25.875)
+2026-12-28T11:11:42.372+05:30  INFO 988 --- [ems] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-28T11:11:42.467+05:30  INFO 988 --- [ems] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-28T11:11:42.479+05:30  INFO 988 --- [ems] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-28T11:11:42.488+05:30  INFO 988 --- [ems] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-28T11:11:42.529+05:30  INFO 988 --- [ems] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
