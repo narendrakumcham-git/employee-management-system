@@ -28,7 +28,7 @@ public class EmployeeController {
     }
 
     @PutMapping("{id}/update")
-    public ResponseEntity<ResponseDto> updateEmployee(@PathVariable long id, @RequestBody RequestDto emp) {
+    public ResponseEntity<ResponseDto> updateEmployee(@PathVariable long id, @Valid @RequestBody RequestDto emp) {
         return employeeService.updateEmployee(id, emp);
     }
 
@@ -38,12 +38,12 @@ public class EmployeeController {
     }
 
     @PatchMapping("/{id}/updateemail")
-    public ResponseEntity<ResponseDto> updateEmail(@PathVariable long id, @RequestHeader String oldEmail, @RequestHeader String newMail) {
+    public ResponseEntity<ResponseDto> updateEmail(@PathVariable long id,@RequestHeader String oldEmail, @Valid @RequestHeader String newMail) {
         return employeeService.updateEmail(id, oldEmail, newMail);
     }
 
     @PatchMapping("/updatepassword")
-    public ResponseEntity<ResponseDto> updatePassword(@RequestHeader String email, @RequestHeader String oldPassword, @RequestHeader String newPassword) {
+    public ResponseEntity<ResponseDto> updatePassword(@RequestHeader String email, @RequestHeader String oldPassword, @Valid @RequestHeader String newPassword) {
         return employeeService.updatePassword(email, oldPassword, newPassword);
     }
 

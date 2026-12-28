@@ -33,12 +33,15 @@ public class EmployeeServiceImp implements EmployeeService {
     }
 
     public ResponseEntity<ResponseDto> createEmployee(RequestDto emp) {
+        if (employeeRespository.existsByEmail(emp.getEmail()))
+            throw new InvalidCredentialsException("Email already exists");
         Employee dbEmp = objectMapper.convertValue(emp, Employee.class);
         return ResponseEntity.ok(objectMapper.convertValue(employeeRespository.save(dbEmp), ResponseDto.class));
     }
 
     public ResponseEntity<ResponseDto> updateEmployee(long id, RequestDto emp) {
-        Employee dbEmp = fetch(id);
+        if(!employeeRespository.existsById(id))
+            throw new EmployeeNotFoundException("Employee is not exist by given id: "+id);
         Employee requestEmployee = objectMapper.convertValue(emp, Employee.class);
         requestEmployee.setId(id);
         return ResponseEntity.ok(objectMapper.convertValue(employeeRespository.save(requestEmployee), ResponseDto.class));
@@ -53,8 +56,8 @@ public class EmployeeServiceImp implements EmployeeService {
     }
 
     public ResponseEntity<ResponseDto> updateEmail(long id, String oldEmail, String newEmail) {
-        if (!employeeRespository.existsByEmail(oldEmail))
-            throw new InvalidCredentialsException("Email not Found");
+        if (!employeeRespository.existsByIdAndEmail(id,oldEmail))
+            throw new InvalidCredentialsException("Email with provided id: "+id+" is not Found");
         Employee emp = fetch(id);
         emp.setEmail(newEmail);
         return ResponseEntity.ok(objectMapper.convertValue(employeeRespository.save(emp), ResponseDto.class));
@@ -70,6 +73,8 @@ public class EmployeeServiceImp implements EmployeeService {
     }
 
     public ResponseEntity<String> deleteEmployee(long id) {
+        if(!employeeRespository.existsById(id))
+            throw new EmployeeNotFoundException("Employee is not exist by given id: "+id);
         employeeRespository.deleteById(id);
         return ResponseEntity.ok("Employee with given id: " + id + " deleted sucessfully");
     }
